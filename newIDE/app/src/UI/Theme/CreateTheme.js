@@ -3,8 +3,8 @@ import { darken, lighten } from '@material-ui/core/styles';
 
 const closeableTabSizeOverrides = {
   width: 200,
-  height: 30,
-  closeButtonWidth: 24,
+  height: 28,
+  closeButtonWidth: 22,
 };
 
 export function getMuiOverrides({

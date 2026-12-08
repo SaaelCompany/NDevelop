@@ -16,9 +16,9 @@
 .mosaic-gd-theme .mosaic-window .mosaic-window-title {
   padding-left: 8px; /* Follow same spacing as in the rest of the app. */
   color: var(--mosaic-title-color) !important;
-  font-weight: 400 !important;
+  font-weight: 600 !important;
   font-family: var(--gdevelop-modern-font-family);
-  font-size: 15px; /* Same as ClosableTabs font size */
+  font-size: 13px; /* Closer to Construct panel captions */
 }
 
 /* Hovered titlebar background */

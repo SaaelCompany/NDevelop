@@ -34,15 +34,21 @@ import {
 } from '../../SceneEditor/InstanceOrObjectPropertiesEditorContainer';
 import { useDoNowOrAfterRender } from '../../Utils/UseDoNowOrAfterRender';
 
+// Construct 3-like layout: Properties | Layout View | (Project objects / Layers)
 const initialMosaicEditorNodes = {
   direction: 'row',
   first: 'properties',
-  splitPercentage: 23,
+  splitPercentage: 22,
   second: {
     direction: 'row',
     first: 'instances-editor',
-    second: 'objects-list',
-    splitPercentage: 77,
+    second: {
+      direction: 'column',
+      first: 'objects-list',
+      second: 'layers-list',
+      splitPercentage: 62,
+    },
+    splitPercentage: 78,
   },
 };
 

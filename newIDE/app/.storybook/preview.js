@@ -10,11 +10,12 @@ export const globalTypes = {
   themeName: {
     name: 'Theme',
     description: 'Global theme for components',
-    defaultValue: 'GDevelop default Dark',
+    defaultValue: 'Construct 3',
     toolbar: {
       icon: 'circlehollow',
       // See theme names in ThemeRegistry.js
       items: [
+        'Construct 3',
         'GDevelop default Dark',
         'GDevelop default Light',
         'Blue Dark',

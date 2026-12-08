@@ -6,9 +6,11 @@ import NordTheme from './NordTheme';
 import SolarizedDarkTheme from './SolarizedDarkTheme';
 import OneDarkTheme from './OneDarkTheme';
 import RosePineTheme from './RosePineTheme';
+import Construct3Theme from './Construct3Theme';
 
 /*eslint no-useless-computed-key: "off"*/
 export const themes = {
+  ['Construct 3']: Construct3Theme,
   ['GDevelop default Dark']: DefaultDarkTheme,
   ['GDevelop default Light']: DefaultLightTheme,
   ['Blue Dark']: BlueDarkTheme,
