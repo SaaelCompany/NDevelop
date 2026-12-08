@@ -26,7 +26,7 @@ export const Toolbar = React.memo<ToolbarProps>(
   ({
     children,
     borderBottomColor,
-    height = 40,
+    height = 36,
     paddingBottom,
     hidden,
   }: ToolbarProps) => {

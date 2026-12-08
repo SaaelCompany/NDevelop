@@ -2,7 +2,6 @@
 import * as React from 'react';
 
 import MenuIcon from '../UI/CustomSvgIcons/Menu';
-import IconButton from '../UI/IconButton';
 import GDevelopThemeContext from '../UI/Theme/GDevelopThemeContext';
 import Window from '../Utils/Window';
 import {
@@ -30,13 +29,31 @@ const styles = {
     alignItems: 'flex-end',
     position: 'relative', // to ensure it is displayed above any global iframe.
   },
-  menuIcon: {
+  menuButton: {
     marginLeft: 4,
-    marginRight: 4,
-    // Make the icon slightly bigger to be centered on the row, so it aligns
-    // with the project manager icon.
-    width: 34,
-    height: 34,
+    marginRight: 6,
+    marginBottom: 2,
+    height: 28,
+    paddingLeft: 6,
+    paddingRight: 10,
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 4,
+    border: '1px solid #c8c8c8',
+    borderRadius: 2,
+    backgroundColor: '#f7f7f7',
+    backgroundImage: 'linear-gradient(to bottom, #ffffff 0%, #ececec 100%)',
+    cursor: 'pointer',
+    color: '#1a1a1a',
+    fontFamily: 'inherit',
+    fontSize: 13,
+    fontWeight: 600,
+    lineHeight: '20px',
+  },
+  menuIconWrap: {
+    display: 'inline-flex',
+    width: 18,
+    height: 18,
   },
   askAiContainer: {
     marginBottom: 4,
@@ -205,19 +222,21 @@ export default function TabsTitlebar({
       className={WINDOW_DRAGGABLE_PART_CLASS_NAME}
     >
       <TitleBarLeftSafeMargins />
-      <IconButton
-        size="small"
+      <button
+        type="button"
         // Even if not in the toolbar, keep this ID for backward compatibility for tutorials.
         id="main-toolbar-project-manager-button"
-        // The whole bar is draggable, so prevent the icon to be draggable,
+        // The whole bar is draggable, so prevent the button to be draggable,
         // as it can affect the ability to open the menu.
         className={WINDOW_NON_DRAGGABLE_PART_CLASS_NAME}
-        style={styles.menuIcon}
-        color="default"
+        style={styles.menuButton}
         onClick={toggleProjectManager}
       >
-        <MenuIcon />
-      </IconButton>
+        <span style={styles.menuIconWrap}>
+          <MenuIcon fontSize="small" style={{ fontSize: 18 }} />
+        </span>
+        Menu
+      </button>
       {renderTabs(onEditorTabHovered, onEditorTabClosing)}
       {shouldDisplayAskAi ? (
         <div

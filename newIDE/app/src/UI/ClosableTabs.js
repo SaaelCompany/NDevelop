@@ -93,7 +93,7 @@ export const ClosableTabs = ({ hideLabels, renderTabs }: ClosableTabsProps) => {
     flexWrap: 'nowrap', // Single line of tab...
     overflowX: 'overlay', // ...scroll horizontally if needed
     overflowY: 'hidden', // ...never scroll vertically (useful on Safari)
-    marginTop: 6,
+    marginTop: 4,
   };
 
   const onScroll = React.useCallback((event: WheelEvent) => {
@@ -247,12 +247,12 @@ export function ClosableTab({
           // that there are more tabs.
           scrollMarginRight: 20,
           scrollMarginLeft: 20,
-          // Style:
-          borderTopRightRadius: 8,
-          borderTopLeftRadius: 8,
-          borderTop: '1px solid black',
-          borderRight: '1px solid black',
-          borderLeft: '1px solid black',
+          // Style — flatter Construct-like tabs (small top radius, light borders):
+          borderTopRightRadius: 4,
+          borderTopLeftRadius: 4,
+          borderTop: '1px solid',
+          borderRight: '1px solid',
+          borderLeft: '1px solid',
           borderBottom: 'none',
           borderColor: active
             ? gdevelopTheme.closableTabs.selectedBorderColor

@@ -1,0 +1,115 @@
+/**
+ * Construct 3-inspired chrome overrides.
+ * Applied when body has .Construct3Theme (set by FullThemeProvider).
+ */
+
+.Construct3Theme .mosaic-gd-theme .mosaic-window-toolbar {
+  border-top-right-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+  height: 26px !important;
+  min-height: 26px !important;
+  background-image: linear-gradient(
+    to bottom,
+    #397cc7 0%,
+    #2e67a1 100%
+  ) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+
+.Construct3Theme .mosaic-gd-theme .mosaic-window .mosaic-window-title {
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  line-height: 26px !important;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+}
+
+.Construct3Theme .mosaic-gd-theme .mosaic-window-controls,
+.Construct3Theme .mosaic-gd-theme .mosaic-default-control,
+.Construct3Theme .mosaic-gd-theme .mosaic-window-controls button,
+.Construct3Theme .mosaic-gd-theme .mosaic-window-controls svg {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+
+.Construct3Theme .mosaic-gd-theme .mosaic-window-controls .MuiIconButton-root {
+  width: 24px !important;
+  height: 24px !important;
+  padding: 0 !important;
+}
+
+.Construct3Theme .mosaic-gd-theme .mosaic-tile {
+  margin: 1px;
+  margin-top: 0;
+  margin-bottom: 0;
+  border: 1px solid #c0c0c0;
+}
+
+.Construct3Theme .mosaic-gd-theme .mosaic-window-body {
+  background: #ffffff !important;
+}
+
+.Construct3Theme .mosaic-gd-theme.mosaic-blueprint-theme .mosaic-window .mosaic-window-toolbar.draggable:hover,
+.Construct3Theme .mosaic-gd-theme.mosaic.mosaic-blueprint-theme .mosaic-preview .mosaic-window-toolbar.draggable:hover {
+  background-image: linear-gradient(
+    to bottom,
+    #4588d0 0%,
+    #3572b0 100%
+  ) !important;
+}
+
+/* Sharper, flatter closable tabs like Construct view tabs */
+.Construct3Theme .almost-invisible-scrollbar {
+  margin-top: 4px !important;
+}
+
+/* Drawer / project manager caption */
+.Construct3Theme .MuiAppBar-colorPrimary {
+  background-color: #2e67a1 !important;
+  background-image: linear-gradient(
+    to bottom,
+    #397cc7 0%,
+    #2e67a1 100%
+  ) !important;
+}
+
+/* Compact toolbar strip */
+.Construct3Theme .main-frame {
+  background-color: #e8e8e8;
+}
+
+/* Property-grid feel for alternating rows in tables */
+.Construct3Theme .MuiTableRow-root:nth-child(odd) {
+  background-color: #f7f7f7;
+}
+
+/* Accordion / property category headers like C3 */
+.Construct3Theme .MuiAccordionSummary-root {
+  background-color: #ebebeb !important;
+  min-height: 28px !important;
+  border-top: 1px solid #d0d0d0;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+.Construct3Theme .MuiAccordionSummary-content {
+  margin: 4px 0 !important;
+}
+
+.Construct3Theme .MuiAccordion-root {
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.Construct3Theme .MuiPaper-rounded {
+  border-radius: 2px !important;
+}
+
+/* Compact titlebar strip continuity with toolbar */
+.Construct3Theme .title-bar-draggable-part {
+  border-bottom: 1px solid #d0d0d0;
+}
+
+/* Soften icon buttons in the C3 toolbar */
+.Construct3Theme .MuiIconButton-root {
+  border-radius: 2px !important;
+}
